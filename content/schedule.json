@@ -6,20 +6,21 @@
       "time": "06:15 PM",
       "date": "2026-11-20",
       "address": "",
-      "location": "Anthem Community Park, Field 4",
-      "title": "Chiefs or Patriots",
+      "location": "Anthem Community Park",
+      "title": "Patriots",
       "type": "game",
-      "result": "",
+      "result": "W 28-0",
       "team": "13U Falcons"
     },
     {
       "type": "game",
       "gameType": "Championship",
       "team": "13U Falcons",
-      "title": "TBD",
+      "title": "vs. Saints",
       "date": "2026-11-21",
       "time": "10:00 AM",
-      "location": "Anthem Community Park, Field 4"
+      "location": "Anthem Community Park",
+      "result": "L 6-7"
     },
     {
       "games": [],
